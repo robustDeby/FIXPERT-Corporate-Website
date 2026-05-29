@@ -1,0 +1,11 @@
+/*
+Theme Name: FIXPERT Proto
+Theme URI: https://example.com/
+Author: FIXPERT Team
+Description: Minimal prototype theme for FIXPERT migration
+Version: 0.1
+*/
+
+body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#222}
+.site-header{background:#0b6ef6;color:#fff;padding:20px}
+.site-footer{background:#f5f5f5;padding:20px;text-align:center;color:#666}
